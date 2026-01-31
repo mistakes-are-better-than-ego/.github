@@ -1,1 +1,3 @@
-# .github
+# *Mistakes Are Better Than Ego*
+## *Ever wonder why some people thrive while others struggle? In this video, we explore the powerful philosophy that mistakes are far more valuable than ego. Learn how to shift your mindset, reduce stress, and embrace growth. Discover why a mistake can be a stepping stone to success, while ego is a stumbling block. Watch to transform your perspective and unlock your true potential. Don't let your ego hold you back!* [More details…](https://spiritualkhazaana.com/web-stories/mistakes-are-better-than-ego/)
+## #MistakesVsEgo #PersonalGrowth #LifeLessons #MindsetShift #SuccessMindset #ShortsMotivation
